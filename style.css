@@ -1,0 +1,196 @@
+/* Instagram Unfollowers Checker - Website Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f0f23 100%);
+  color: #f0f0f0;
+  min-height: 100vh;
+  padding: 40px 20px;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  color: #a0a0a0;
+  font-size: 1.1rem;
+}
+
+.instructions,
+.features,
+.warning {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.instructions h3,
+.features h3,
+.warning h3 {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+}
+
+.instructions ol {
+  padding-left: 20px;
+}
+
+.instructions li,
+.features li,
+.warning li {
+  margin-bottom: 10px;
+  color: #c0c0c0;
+}
+
+.instructions a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.instructions a:hover {
+  text-decoration: underline;
+}
+
+.instructions code {
+  background: rgba(102, 126, 234, 0.2);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-family: 'Fira Code', 'Consolas', monospace;
+  font-size: 0.9em;
+  color: #667eea;
+}
+
+.code-box {
+  background: #0d1117;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.code-header span {
+  font-weight: 600;
+  color: #a0a0a0;
+}
+
+.code-box pre {
+  padding: 20px;
+  overflow-x: auto;
+  max-height: 300px;
+}
+
+.code-box code {
+  font-family: 'Fira Code', 'Consolas', monospace;
+  font-size: 0.85rem;
+  color: #8b949e;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.copy-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+.copy-btn.copied {
+  background: linear-gradient(135deg, #00bf63 0%, #00a854 100%);
+}
+
+.features ul,
+.warning ul {
+  list-style: none;
+}
+
+.warning {
+  background: rgba(237, 73, 86, 0.1);
+  border-color: rgba(237, 73, 86, 0.3);
+}
+
+.warning h3 {
+  color: #ed4956;
+}
+
+.footer {
+  text-align: center;
+  padding-top: 20px;
+  color: #606060;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.version {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #404040;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 16px;
+  }
+
+  .header h1 {
+    font-size: 1.5rem;
+  }
+
+  .instructions,
+  .features,
+  .warning {
+    padding: 20px;
+  }
+}
